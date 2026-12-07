@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:heart_of_the_sea",
+    "minecraft:diamond"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mermod:sea_crystal"
+  }
+}

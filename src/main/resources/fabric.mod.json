@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "mermod",
+  "version": "${version}",
+  "name": "Mermod",
+  "description": "Mermod adds a magical necklace that transforms you into a merperson in water!",
+  "authors": [
+    "ThatPreston"
+  ],
+  "contributors": [
+    "albertosaurio65",
+    "Junnaturefox",
+    "Lobster0228",
+    "PinguinLars"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/mermod-fabric",
+    "sources": "https://github.com/ThatPreston/Mermod"
+  },
+  "license": "MPL-2.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.thatpreston.mermod.fabric.MermodFabric"
+    ],
+    "client": [
+      "io.github.thatpreston.mermod.fabric.MermodFabricClient"
+    ]
+  },
+  "mixins": [
+    "mermod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
